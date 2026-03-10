@@ -1,0 +1,334 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Shreeja Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6ff;
+transition:0.3s;
+}
+
+/* Dark Mode */
+
+.dark-mode{
+background:#121212;
+color:white;
+}
+
+.dark-mode .card{
+background:#1e1e1e;
+color:white;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 80px;
+background:#6c63ff;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.toggle-btn{
+background:white;
+color:#6c63ff;
+border:none;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#6c63ff,#48c6ef);
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+/* Resume Button */
+
+.resume-btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#6c63ff;
+border-radius:25px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Social Icons */
+
+.social-icons{
+margin-top:20px;
+}
+
+.social-icons a{
+color:white;
+font-size:30px;
+margin:10px;
+}
+
+/* Sections */
+
+section{
+padding:60px 120px;
+}
+
+h2{
+margin-bottom:20px;
+color:#6c63ff;
+}
+
+/* Cards */
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Skills */
+
+.skills span{
+display:inline-block;
+background:#6c63ff;
+color:white;
+padding:8px 15px;
+margin:5px;
+border-radius:20px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#6c63ff;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div><b>Shreeja</b></div>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+
+<button class="toggle-btn" onclick="darkMode()">
+Dark Mode
+</button>
+
+</div>
+
+</nav>
+
+<div class="hero">
+
+<h1>PATLOLLA SHREEJA</h1>
+<p>Computer Science Student @ BVRIT Narsapur</p>
+<p>Hyderabad, Telangana, India</p>
+
+<a href="resume.pdf" class="resume-btn" download>
+Download Resume
+</a>
+
+<div class="social-icons">
+
+<a href="https://github.com/Shreeja1234567">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/patlolla-shreeja-090165293/">
+<i class="fab fa-linkedin"></i>
+</a>
+
+</div>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+Computer Science Engineering student interested in software development,
+machine learning, and problem solving. I enjoy learning new technologies
+and building projects that solve real world problems.
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+<b>B.Tech in Computer Science Engineering</b><br>
+B. V. Raju Institute of Technology, Narsapur<br>
+2023 – 2027
+</div>
+
+<div class="card">
+<b>Intermediate (MPC)</b><br>
+Narayana Junior College, Telangana<br>
+2021 – 2023
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skills">
+
+<span>Python</span>
+<span>C</span>
+<span>Java</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>MySQL</span>
+<span>Git</span>
+<span>VS Code</span>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+
+<h3>Heart Attack Prediction Using Retinal Images</h3>
+
+<p>
+Developed a machine learning system that analyzes retinal fundus images
+to predict heart attack risk using deep learning techniques like CNN
+and LSTM. This system extracts blood vessel patterns from retinal images
+to assist in early medical diagnosis.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Cafe Management System</h3>
+
+<p>
+Developed a Python-based cafe management system with a menu-driven
+interface to manage cafe operations. The system allows displaying menu
+items, placing orders, calculating total bills and tracking sales using
+Python data structures such as lists and dictionaries.
+</p>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2>Certifications</h2>
+
+<div class="card">
+Python Full Stack Developer Virtual Internship (2024)
+</div>
+
+<div class="card">
+Cisco Programming Essentials in C++ (2025)
+</div>
+
+<div class="card">
+Explore Machine Learning using Python – Infosys Springboard (2025)
+</div>
+
+<div class="card">
+Soft Skills – NPTEL (2025)
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+Email: 23211a05n5@gmail.com
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Shreeja Portfolio
+
+</footer>
+
+<script>
+
+function darkMode(){
+document.body.classList.toggle("dark-mode");
+}
+
+</script>
+
+</body>
+</html>
+```
